@@ -2,10 +2,6 @@
   <img src="VEILGATE.jpg" alt="FIGUREVAULT" width="100%">
 </p>
 
-&#x20;\<p align="center">
-&#x20; \<img src="VEILGATE Contact Experience.jpg" alt="VEILGATE - Contact Experience" width="100%">
-\</p>
-
 ### VEILGATE | Contact Experience
 
 **An immersive fantasy-inspired Contact Experience built around mystery, atmosphere, and interactive communication.**
@@ -121,7 +117,5 @@ Designed & Developed by **Sina Rezaei**.
 - 🚀 [StarvixHub](https://starvixhub.github.io/)
 
 Part of the StarvixHub creative development collection.
-
-© 2026 Sina Rezaei. All rights reserved.
 
 © 2026 Sina Rezaei. All rights reserved.
