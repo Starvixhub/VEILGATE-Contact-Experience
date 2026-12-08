@@ -14,7 +14,7 @@ Combining cinematic typography, atmospheric lighting, abstract landscapes, inter
 
 ## Screenshot
 
-\<p align="center">   \<img src="starvixhub-github-io-VEILGATE.png" alt="VEILGATE" width="100%"> \</p>
+\<p align="center">   \<img src="VEILGATE-Screen.png" alt="VEILGATE" width="100%"> \</p>
 
 ## ✅ Experience
 
