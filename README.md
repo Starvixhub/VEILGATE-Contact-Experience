@@ -100,6 +100,7 @@ The project can also be deployed using GitHub Pages.
 ## 🌐 Live Demo
 
 - [🌐 GitHub Pages](https://starvixdev.github.io/VEILGATE/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a11585-8207-7713-b0b2-5d309085c045)
 
 ## 📄 License
 
