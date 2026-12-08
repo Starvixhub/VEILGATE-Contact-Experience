@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="FigureVault.jpg" alt="FIGUREVAULT" width="100%">
+  <img src="VEILGATE.jpg" alt="FIGUREVAULT" width="100%">
 </p>
 
 # FIGUREVAULT
@@ -8,7 +8,7 @@ FIGUREVAULT is a modern e-commerce UI for action figures, anime characters, gami
 
 Combining a bold gallery-inspired aesthetic with conversion-focused UX, it delivers a fast, responsive storefront built for collectors.
 
-## Features
+## ✅ Features
 
 * Responsive e-commerce layout
 * Collector-focused product showcase
@@ -21,7 +21,7 @@ Combining a bold gallery-inspired aesthetic with conversion-focused UX, it deliv
 * Dark, white, and red visual system
 * Smooth hover and interaction effects
 
-## Built With
+## 🛠️ Built With
 
 * HTML5
 * CSS3
@@ -29,7 +29,7 @@ Combining a bold gallery-inspired aesthetic with conversion-focused UX, it deliv
 * Google Fonts
 * Unsplash
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 FIGUREVAULT/
@@ -42,11 +42,23 @@ FIGUREVAULT/
 
 [View Live Demo](https://starvixdev.github.io/FIGUREVAULT/)
 
-## License
+## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
-## Credits
+See [`LICENSE`](https://github.com/Starvixhub/ABYSS-Dark/blob/main/LICENSE) for details.
 
-**STARVIX**
-**DESIGN & DEVELOPER BY SINA REZAEI**
+---
+
+## Design & Development
+
+**StarvixHub** | **StarvixDev**
+
+Designed & Developed by **Sina Rezaei**.
+
+- 🌐 [StarvixDev](https://starvixdev.github.io/)
+- 🚀 [StarvixHub](https://starvixhub.github.io/)
+
+Part of the StarvixHub creative development collection.
+
+© 2026 Sina Rezaei. All rights reserved.
