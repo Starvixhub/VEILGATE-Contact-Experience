@@ -62,6 +62,7 @@ The contact form is presented as a transmission point, inviting visitors to send
 
 > **Every journey begins somewhere. Some messages travel beyond the ordinary world.**
 
+
 ## 📁 Project Structure
 
 ```text
