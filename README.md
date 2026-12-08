@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="VEILGATE.jpg" alt="FIGUREVAULT" width="100%">
+  <img src="VEILGATE.jpg" alt="VEILGATE" width="100%">
 </p>
 
 ### VEILGATE | Contact Experience
@@ -14,7 +14,9 @@ Combining cinematic typography, atmospheric lighting, abstract landscapes, inter
 
 ## Screenshot
 
-\<p align="center">   \<img src="VEILGATE-Screen.png" alt="VEILGATE" width="100%"> \</p>
+<p align="center">
+  <img src="VEILGATE-Screen.png" alt="VEILGATE" width="100%">
+</p>
 
 ## ✅ Experience
 
