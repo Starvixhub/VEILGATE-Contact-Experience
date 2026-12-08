@@ -784,78 +784,73 @@ textarea:focus {
 }
 
 
-/* FOOTER */
+/* REALMGATE FOOTER */
 
-footer {
-    border-top: 1px solid var(--line);
-
-    padding: 28px 20px;
+.realm-footer {
+    width: 100%;
+    padding: 25px 20px;
 
     display: flex;
-
     justify-content: space-between;
-
     align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 
-    gap: 30px;
+    border-top: 1px solid var(--line);
+    background: rgba(7, 6, 17, 0.55);
 
-    color: #555060;
-
-    font-size: 8px;
-
-    letter-spacing: 2px;
-}
-
-.footer-copy {
-    display: flex;
-
-    gap: 30px;
-
-    align-items: center;
-}
-
-.developer {
-    display: flex;
-
-    align-items: center;
-
-    gap: 14px;
-}
-
-.developer-brand {
-    color: #a987ff;
-
-    font-family: "Cinzel", serif;
-
-    font-size: 13px;
-
-    font-weight: 600;
-
-    letter-spacing: 3px;
-
-    text-shadow:
-        0 0 15px rgba(169,135,255,.25);
-}
-
-.developer-link {
     color: #777184;
-
-    text-decoration: none;
-
-    font-size: 8px;
-
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
     letter-spacing: 1.5px;
-
-    transition: .3s;
 }
 
-.developer-link:hover {
+.footer-project,
+.footer-credit,
+.footer-brands {
+    display: flex;
+    align-items: center;
+}
+
+.footer-name {
+    color: #a987ff;
+    font-family: "Cinzel", serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px rgba(169, 135, 255, .25);
+}
+
+.footer-credit {
+    gap: 7px;
+}
+
+.footer-author {
     color: #c2b2ed;
-
-    text-shadow:
-        0 0 12px rgba(194,178,237,.2);
+    font-weight: 600;
 }
 
+.footer-brands {
+    gap: 13px;
+}
+
+.footer-brands a {
+    color: #9991ad;
+    text-decoration: none;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    transition: color .3s ease, text-shadow .3s ease;
+}
+
+.footer-brands a:hover {
+    color: #c2b2ed;
+    text-shadow: 0 0 12px rgba(194, 178, 237, .2);
+}
+
+.footer-divider {
+    color: #8e70e8;
+    font-size: 10px;
+}
 
 /* RESPONSIVE */
 
@@ -877,26 +872,21 @@ footer {
 
 @media (max-width: 700px) {
 
-    footer {
+    .realm-footer {
         flex-direction: column;
-
-        align-items: flex-start;
+        justify-content: center;
+        gap: 14px;
+        padding: 25px 15px;
+        text-align: center;
     }
 
-    .footer-copy {
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 8px;
+    .footer-credit {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .developer {
-        flex-direction: column;
-
-        align-items: flex-start;
-
-        gap: 8px;
+    .footer-brands {
+        justify-content: center;
     }
 }
 
